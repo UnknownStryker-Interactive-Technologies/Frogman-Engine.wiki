@@ -1,11 +1,14 @@
 To do:
 
-Upgrade FE::exception:
+add functionality for FE::exception:
 e.g.
 
 EXPECTED: 0
 
 ACTUAL: 1
+
+Minimize runtime exception log IO overhead.
+
 
 Global / Thread Local memory leak reporter
 
@@ -59,4 +62,4 @@ Start building a FPS/TPS game utilizing Frogman Engine.
 
 Due date: 2027
 
-Frogman Engine Editor? Some day in the future.
+Frogman Engine Editor with a visual scripting language? Some day in the future. Translate [Visual Script -> C++].
