@@ -28,10 +28,6 @@ D3D12
 
 Analyze Unreal and Cocos Game Frameworks
 
-Abstracted SIMDs AVX, AVX2, and AVX512
-
-optimize code and write test cases
-
 memory utilization data serializer
 
 configuration deserializer
