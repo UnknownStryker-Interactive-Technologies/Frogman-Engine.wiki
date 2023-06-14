@@ -1,5 +1,9 @@
 To do:
 
+integrate tbb allocator
+
+code FE::string
+
 add functionality for FE::exception:
 e.g.
 
@@ -13,10 +17,6 @@ Minimize runtime exception log IO overhead.
 Global / Thread Local memory leak reporter
 
 implement thread_local function table with a dedicated thread_local function pool on heap
-
-integrate tbb allocator
-
-understand TBB job system
 
 memory pool classes FE::pool, FE::concurrent_pool, FE::pool_allocator, and FE::concurrent _pool_allocator.
 
