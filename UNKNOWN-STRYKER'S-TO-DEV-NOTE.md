@@ -2,19 +2,9 @@ To do:
 
 integrate tbb allocator
 
-code FE::string
-
-add functionality for FE::exception:
-e.g.
-
-EXPECTED: 0
-
-ACTUAL: 1
-
-Minimize runtime exception log IO overhead.
-
-
 Global / Thread Local memory leak reporter
+
+code FE::string
 
 implement thread_local function table with a dedicated thread_local function pool on heap
 
