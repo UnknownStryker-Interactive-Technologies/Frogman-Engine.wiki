@@ -1,7 +1,5 @@
 To do:
 
-integrate tbb allocator
-
 Global / Thread Local memory leak reporter
 
 code FE::string
