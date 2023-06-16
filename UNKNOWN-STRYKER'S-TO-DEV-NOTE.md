@@ -1,7 +1,5 @@
 To do:
 
-Global / Thread Local memory leak reporter
-
 code FE::string
 
 implement thread_local function table with a dedicated thread_local function pool on heap
