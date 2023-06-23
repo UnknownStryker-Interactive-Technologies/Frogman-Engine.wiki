@@ -1,5 +1,9 @@
 To do:
 
+Add new features to the FE::algorithm::string module
+
+Design FE::iterator<T>
+
 code FE::string
 
 implement thread_local function table with a dedicated thread_local function pool on heap
