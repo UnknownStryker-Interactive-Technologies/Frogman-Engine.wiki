@@ -2,6 +2,8 @@ To do:
 
 Add new features to the FE::algorithm::string module
 
+compare_strings_regardless_of_capitalization()
+
 Design FE::iterator<T>
 
 code FE::string
