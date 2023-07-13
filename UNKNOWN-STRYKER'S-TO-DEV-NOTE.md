@@ -1,6 +1,6 @@
 To do:
 
-FE::stack, FE::concurrent_stack
+FE::concurrent_stack
 
 - stack trace debug dump file generator
 
