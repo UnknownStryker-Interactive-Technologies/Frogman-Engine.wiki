@@ -2,6 +2,8 @@ To do:
 
 FE::stack, FE::concurrent_stack
 
+- stack trace debug dump file generator
+
 string algorithm
 
 code FE::string
