@@ -19,19 +19,11 @@ template container classes: FE::array, FE::concurrent_array, FE::list, FE::concu
 
 D3D12
 
-Analyze Unreal and Cocos Game Frameworks
-
-memory utilization data serializer
-
-configuration deserializer
-
 Frogman API Header Tool and reflection system
 
 game loop parallelism system
 
-DirectX12 renderer
-
-OpenGL or Vulkan Linux renderer
+DirectX11 renderer
 
 Fidelity FSR
 
@@ -45,9 +37,9 @@ game components
 
 FPS/TPS game dev features
 
-——————————————————————————-
+OpenGL Linux renderer
 
-Start building a FPS/TPS game utilizing Frogman Engine.
+——————————————————————————-
 
 Due date: 2027
 
