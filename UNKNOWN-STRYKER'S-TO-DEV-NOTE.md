@@ -17,11 +17,7 @@ template container classes: FE::array, FE::concurrent_array, FE::list, FE::concu
 
 ---- Due Date: December, 2023 ----
 
-D3D12
-
-Frogman API Header Tool and reflection system
-
-game loop parallelism system
+D3D11
 
 DirectX11 renderer
 
@@ -33,9 +29,13 @@ Culling and optimization systems
 
 physics engine
 
+game loop parallelism system
+
 game components
 
 FPS/TPS game dev features
+
+Frogman Engine Header Tool and reflection system
 
 OpenGL Linux renderer
 
