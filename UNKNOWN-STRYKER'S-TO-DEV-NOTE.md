@@ -1,7 +1,5 @@
 To do:
 
-FE::queue<T, max_element_count>
-
 string algorithm
 
 code FE::string
