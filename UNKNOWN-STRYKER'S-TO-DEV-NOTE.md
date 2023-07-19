@@ -1,7 +1,5 @@
 To do:
 
-string algorithm
-
 code FE::string
 
 implement thread_local function table with a dedicated thread_local function pool on heap
