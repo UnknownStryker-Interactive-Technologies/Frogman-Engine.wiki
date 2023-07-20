@@ -1,6 +1,6 @@
 To do:
 
-code FE::string
+code FE::string / FE::fstring
 
 Smart pointer custom implementation: FE::unique_ptr, FE::shared_ptr, FE::weak_ptr, FE::exclusive_ptr, FE::proxy_ptr, FE::concurrent_unique_ptr, FE::concurrent_shared_ptr, FE::concurrent_weak_ptr, FE::concurrent_exclusive_ptr, and FE::concurrent_proxy_ptr.
 
