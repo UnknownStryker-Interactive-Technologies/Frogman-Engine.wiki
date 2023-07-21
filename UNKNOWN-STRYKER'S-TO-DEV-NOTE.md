@@ -9,7 +9,7 @@ template container classes: FE::array, FE::concurrent_array, FE::list, FE::concu
 memory pool classes: FE::pool, FE::concurrent_pool, FE::pool_allocator, and FE::concurrent _pool_allocator.
 
 
-implement thread_local function table with a dedicated thread_local function pool on heap - it needs (concurrent)linked_array and (concurrent)hash_map
+runtime Function reflection system - it needs (concurrent)linked_array and (concurrent)hash_map
 
 - refactor CMakeLists.txt
 
