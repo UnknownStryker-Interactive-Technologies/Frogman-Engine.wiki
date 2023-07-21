@@ -11,6 +11,7 @@ memory pool classes: FE::pool, FE::concurrent_pool, FE::pool_allocator, and FE::
 
 implement thread_local function table with a dedicated thread_local function pool on heap
 
+- refactor CMakeLists.txt
 
 ---- Due Date: December, 2023 ----
 
