@@ -4,12 +4,12 @@ code FE::string / FE::fstring
 
 Smart pointer custom implementation: FE::unique_ptr, FE::shared_ptr, FE::weak_ptr, FE::exclusive_ptr, FE::proxy_ptr, FE::concurrent_unique_ptr, FE::concurrent_shared_ptr, FE::concurrent_weak_ptr, FE::concurrent_exclusive_ptr, and FE::concurrent_proxy_ptr.
 
-template container classes: FE::array, FE::concurrent_array, FE::list, FE::concurrent_list, FE::linked_array, FE::concurrent_linked_array, FE::deque, FE::concurrent_deque, FE::hash_map, FE::concurrent_hash_map, FE::hash_set, FE::concurrent_hash_set, FE::hash_multimap, FE::concurrent_hash_ multimap, FE::hash_multiset, FE::concurrent_hash_multiset, FE::directed_acyclic_graph, FE::concurrent_directed_acyclic_graph, FE::task_graph, FE::concurrent_stack, FE::concurrent_queue
+template container classes: FE::array, FE::concurrent_array, FE::list, FE::concurrent_list, FE::linked_array, FE::concurrent_linked_array, FE::deque, FE::concurrent_deque, FE::hash_map, FE::concurrent_hash_map, FE::hash_set, FE::concurrent_hash_set, FE::hash_multimap, FE::concurrent_hash_ multimap, FE::hash_multiset, FE::concurrent_hash_multiset, FE::directed_acyclic_graph, FE::concurrent_directed_acyclic_graph, FE::task_graph
 
 memory pool classes: FE::pool, FE::concurrent_pool, FE::pool_allocator, and FE::concurrent _pool_allocator.
 
 
-implement thread_local function table with a dedicated thread_local function pool on heap
+implement thread_local function table with a dedicated thread_local function pool on heap - it needs (concurrent)linked_array and (concurrent)hash_map
 
 - refactor CMakeLists.txt
 
