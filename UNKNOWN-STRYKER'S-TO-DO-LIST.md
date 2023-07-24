@@ -13,7 +13,9 @@ memory pool classes: FE::pool, FE::concurrent_pool, FE::pool_allocator, and FE::
 
 6. Re-write build system scripts in premake
 
-7. DirectX11 renderer
+7. inputstream & outputstream
+
+8. DirectX11 renderer
 
 ---- Due Date: December 2023 ----
 
