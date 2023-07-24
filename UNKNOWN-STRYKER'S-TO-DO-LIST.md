@@ -11,7 +11,9 @@ memory pool classes: FE::pool, FE::concurrent_pool, FE::pool_allocator, and FE::
 
 5. FE::hash_multimap, FE::concurrent_hash_ multimap, FE::hash_multiset, FE::concurrent_hash_multiset, FE::directed_acyclic_graph, FE::concurrent_directed_acyclic_graph, FE::task_graph
 
-6. DirectX11 renderer
+6. Re-write build system scripts in premake
+
+7. DirectX11 renderer
 
 ---- Due Date: December 2023 ----
 
