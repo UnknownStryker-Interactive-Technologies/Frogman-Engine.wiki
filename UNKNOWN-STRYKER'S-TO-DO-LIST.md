@@ -1,8 +1,11 @@
 To do:
 
 0. rebuild TBB
+
  optimize FE_LOG
+
  input stream & output stream
+
  serializer
 
 1. code FE::string / FE::fstring
