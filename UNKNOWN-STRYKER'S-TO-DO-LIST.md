@@ -1,5 +1,7 @@
 To do:
 
+0. separate debug logging system from FE_CORE
+
 1. code FE::string / FE::fstring
 
 2. Smart pointer custom implementation: FE::unique_ptr, FE::shared_ptr, FE::weak_ptr, FE::exclusive_ptr, FE::proxy_ptr, FE::concurrent_unique_ptr, FE::concurrent_shared_ptr, FE::concurrent_weak_ptr, FE::concurrent_exclusive_ptr, and FE::concurrent_proxy_ptr.
