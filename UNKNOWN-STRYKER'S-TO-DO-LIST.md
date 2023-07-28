@@ -1,6 +1,9 @@
 To do:
 
 0. rebuild TBB
+ optimize FE_LOG
+ input stream & output stream
+ serializer
 
 1. code FE::string / FE::fstring
 
@@ -15,9 +18,7 @@ memory pool classes: FE::pool, FE::concurrent_pool, FE::pool_allocator, and FE::
 
 6. Re-write build system scripts in premake
 
-7. inputstream & outputstream
-
-8. DirectX11 renderer
+7. DirectX11 renderer
 
 ---- Due Date: December 2023 ----
 
