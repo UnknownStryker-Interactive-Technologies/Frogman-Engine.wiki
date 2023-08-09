@@ -1,8 +1,8 @@
 To do:
 
-1. code FE::string / FE::fstring
-2. ref_track_map (array + linked array + map)
-3. Smart pointer: FE::unique_ptr, FE::exclusive_ptr, FE::proxy_ptr, FE::concurrent_unique_ptr, FE::concurrent_exclusive_ptr, and FE::concurrent_proxy_ptr.
+1. Smart pointer: FE::unique_ptr, FE::exclusive_ptr, FE::proxy_ptr, FE::concurrent_unique_ptr, FE::concurrent_exclusive_ptr, and FE::concurrent_proxy_ptr.
+
+2. code FE::string / FE::fstring
 
 3. template container classes: FE::array, FE::concurrent_array, FE::list, FE::concurrent_list, FE::linked_array, FE::concurrent_linked_array, FE::deque, FE::concurrent_deque, FE::hash_map, FE::concurrent_hash_map, FE::hash_set, and FE::concurrent_hash_set.
 memory pool classes: FE::pool, FE::concurrent_pool, FE::pool_allocator, and FE::concurrent _pool_allocator.
