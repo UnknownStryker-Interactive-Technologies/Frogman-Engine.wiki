@@ -1,5 +1,7 @@
 To do:
 
+0. type_trait
+
 1. Smart pointer: FE::unique_ptr, FE::exclusive_ptr, FE::proxy_ptr, FE::concurrent_unique_ptr, FE::concurrent_exclusive_ptr, and FE::concurrent_proxy_ptr.
 
 2. code FE::string / FE::fstring
