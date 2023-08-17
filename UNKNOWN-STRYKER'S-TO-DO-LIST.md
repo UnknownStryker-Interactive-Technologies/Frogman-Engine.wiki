@@ -4,8 +4,8 @@ To do:
 
 1. code FE::string / FE::fstring
 
-2. template container classes: FE::array, FE::concurrent_array, FE::list, FE::concurrent_list, FE::linked_array, FE::concurrent_linked_array, FE::deque, FE::concurrent_deque, FE::hash_map, FE::concurrent_hash_map, FE::hash_set, and FE::concurrent_hash_set.
-memory pool classes: FE::pool, FE::concurrent_pool, FE::pool_allocator, and FE::concurrent _pool_allocator.
+2. template container classes: FE::array, FE::concurrent_array, FE::list, FE::concurrent_list, FE::linked_array, FE::concurrent_linked_array, FE::deque, FE::concurrent_deque, FE::hash_map, FE::concurrent_hash_map
+memory pool classes: FE::pool, FE::concurrent_pool, FE::pool_allocator, and FE::concurrent_pool_allocator.
 
 3. refactor FE::exclusive_ptr, and FE::proxy_ptr
 
