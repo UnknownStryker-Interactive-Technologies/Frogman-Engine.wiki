@@ -1,6 +1,6 @@
 To do:
 
-0. add a few features to type_trait and remove duplicate code from stack and queue.
+0. refactor queue
 
 1. code FE::string / FE::fstring
 
