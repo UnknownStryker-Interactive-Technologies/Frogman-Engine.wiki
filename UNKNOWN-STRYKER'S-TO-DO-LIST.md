@@ -1,6 +1,6 @@
 To do:
 
-0. refactor FE::exclusive_ptr, and FE::proxy_ptr
+0. edit FE::exclusive_ptr, and FE::proxy_ptr
 
 1. code FE::string / FE::fstring
 
