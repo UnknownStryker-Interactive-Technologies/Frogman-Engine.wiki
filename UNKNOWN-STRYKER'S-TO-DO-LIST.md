@@ -1,7 +1,5 @@
 To do:
 
-0. edit FE::exclusive_ptr, and FE::proxy_ptr
-
 1. code FE::string / FE::fstring
 
 2. template container classes: FE::array, FE::concurrent_array, FE::list, FE::concurrent_list, FE::linked_array, FE::concurrent_linked_array, FE::deque, FE::concurrent_deque, FE::hash_map, FE::concurrent_hash_map
