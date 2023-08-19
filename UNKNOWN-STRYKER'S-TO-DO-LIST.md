@@ -1,5 +1,7 @@
 To do:
 
+0. remove duplicate algorithms (constexpr)
+
 1. FE::string / FE::fstring
 
 2. FE::string_view (read-only observer)
