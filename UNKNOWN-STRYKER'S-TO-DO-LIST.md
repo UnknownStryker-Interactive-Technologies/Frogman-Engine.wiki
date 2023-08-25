@@ -1,6 +1,8 @@
 To do:
 
-1. FE::string / FE::fstring
+0. string_base
+
+1. FE::string
 
 2. FE::string_view (read-only observer)
 
