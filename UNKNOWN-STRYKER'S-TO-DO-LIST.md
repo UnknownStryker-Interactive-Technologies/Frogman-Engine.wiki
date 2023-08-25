@@ -24,9 +24,9 @@ memory pool classes: FE::pool, FE::concurrent_pool, FE::pool_allocator, and FE::
 
 Culling and optimization systems
 
-physics engine
+PhysX
 
-game loop parallelism system
+Game loop parallelism system
 
 Fidelity FSR
 
@@ -36,9 +36,6 @@ game components
 
 FPS/TPS game dev features
 
-Frogman Engine Header Tool
-
-OpenGL Linux renderer
 
 ——————————————————————————-
 
