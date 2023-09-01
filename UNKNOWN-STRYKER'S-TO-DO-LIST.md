@@ -1,14 +1,12 @@
 To do:
 
-0. char_trait
-
 1. FE::string
 
 2. FE::string_view (read-only observer)
 
 3. concurrent smart pointers: FE::concurrent_unique_ptr(std::atomic<FE::unique_ptr<T>>), FE::concurrent_exclusive_ptr(std::atomic<FE::exclusive_ptr<T>>), and FE::concurrent_proxy_ptr (std::atomic<FE::proxy_ptr<T>>).
 
-4. template container classes: FE::array, FE::concurrent_array, FE::list, FE::concurrent_list, FE::linked_array, FE::concurrent_linked_array, FE::deque, FE::concurrent_deque, FE::hash_map, FE::concurrent_hash_map,
+4. template container classes: FE::array, FE::concurrent_array, FE::list, FE::concurrent_list, FE::deque, FE::concurrent_deque, FE::hash_map, FE::concurrent_hash_map,
 FE::multi_map, FE::concurrent_multi_map
 
 memory pool classes: FE::pool, FE::concurrent_pool, FE::pool_allocator, and FE::concurrent_pool_allocator.
