@@ -2,6 +2,8 @@ To do:
 
 1. FE::string
 
+1.5 index_map, concurrent_index_map
+
 2. FE::string_view (read-only observer)
 
 3. concurrent smart pointers: FE::concurrent_unique_ptr(std::atomic<FE::unique_ptr<T>>), FE::concurrent_exclusive_ptr(std::atomic<FE::exclusive_ptr<T>>), and FE::concurrent_proxy_ptr (std::atomic<FE::proxy_ptr<T>>).
