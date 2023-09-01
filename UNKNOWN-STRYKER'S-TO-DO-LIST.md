@@ -13,13 +13,14 @@ memory pool classes: FE::pool, FE::concurrent_pool, FE::pool_allocator, and FE::
 
 5. Runtime function reflection system. Needs (concurrent)linked_array and (concurrent)hash_map.
  
-6. input stream & output stream
-
-7. serializer
-
-8. DirectX11 renderer
-
 ---- Due Date: December 2023 ----
+
+6. DirectX11 renderer
+
+7. Input stream & output stream
+
+8. serializer
+
 
 Culling and optimization systems
 
