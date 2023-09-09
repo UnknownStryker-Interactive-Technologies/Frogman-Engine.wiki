@@ -1,5 +1,16 @@
 To do:
 
+0. Deprecate cstring.
+
++ cstring_view
+
++ wcstring_view
+
++ ucstring_view
+
++ scstring_view
+
+
 1. FE::string
 
 2. index_map, concurrent_index_map
