@@ -10,6 +10,11 @@ To do:
 
 + scstring_view
 
++ cstring_view8
+
++ cstring_view16
+
++ cstring_view32
 
 1. FE::string
 
