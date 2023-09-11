@@ -1,20 +1,6 @@
 To do:
 
-0. Deprecate cstring.
-
-+ cstring_view
-
-+ wcstring_view
-
-+ ucstring_view
-
-+ scstring_view
-
-+ cstring_view8
-
-+ cstring_view16
-
-+ cstring_view32
+0. Revise Programming Convention Guideline
 
 1. FE::string
 
