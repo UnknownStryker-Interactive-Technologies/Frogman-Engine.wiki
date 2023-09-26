@@ -6,10 +6,10 @@ To do:
 
 3. concurrent smart pointers: FE::concurrent_unique_ptr(std::atomic<FE::unique_ptr<T>>), FE::concurrent_exclusive_ptr(std::atomic<FE::exclusive_ptr<T>>), and FE::concurrent_proxy_ptr (std::atomic<FE::proxy_ptr<T>>).
 
+memory pool classes: FE::pool, FE::concurrent_pool, FE::pool_allocator, and FE::concurrent_pool_allocator.
+
 4. template container classes: FE::array, FE::concurrent_array, FE::list, FE::concurrent_list, FE::deque, FE::concurrent_deque, FE::hash_map, FE::concurrent_hash_map,
 FE::multi_map, FE::concurrent_multi_map, and concurrent_iterators
-
-memory pool classes: FE::pool, FE::concurrent_pool, FE::pool_allocator, and FE::concurrent_pool_allocator.
 
 5. Runtime function reflection system. Needs (concurrent)linked_array and (concurrent)hash_map.
  
