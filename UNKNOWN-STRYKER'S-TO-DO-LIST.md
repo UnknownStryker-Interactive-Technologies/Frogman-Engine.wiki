@@ -1,8 +1,8 @@
 To do:
 
-1. index_map, concurrent_index_map
+1. FE::concurrent_unique_ptr - std::atomic<FE::unique_ptr<T>>
 
-2. concurrent smart pointers: FE::concurrent_unique_ptr(std::atomic<FE::unique_ptr<T>>), FE::concurrent_exclusive_ptr(std::atomic<FE::exclusive_ptr<T>>), and FE::concurrent_proxy_ptr (std::atomic<FE::proxy_ptr<T>>).
+2. concurrent_index_map, FE::concurrent_exclusive_ptr(std::atomic<FE::exclusive_ptr<T>>), and FE::concurrent_proxy_ptr(std::atomic<FE::proxy_ptr<T>>).
 
 memory pool classes: FE::pool, FE::concurrent_pool, FE::pool_allocator, and FE::concurrent_pool_allocator.
 
