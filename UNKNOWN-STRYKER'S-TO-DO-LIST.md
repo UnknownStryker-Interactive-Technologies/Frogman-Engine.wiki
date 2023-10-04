@@ -9,7 +9,7 @@ memory pool classes: FE::pool, FE::concurrent_pool, FE::pool_allocator, and FE::
 2. template container classes: FE::list, FE::concurrent_list, FE::deque, FE::concurrent_deque, FE::hash_map, FE::concurrent_hash_map,
 FE::map, and FE::concurrent_map, FE::multi_map, and FE::concurrent_multi_map
 
-3. Runtime function reflection system. Needs (concurrent)linked_array and (concurrent)hash_map.
+3. Runtime function reflection system.
 
 4. +Doxygen
 
