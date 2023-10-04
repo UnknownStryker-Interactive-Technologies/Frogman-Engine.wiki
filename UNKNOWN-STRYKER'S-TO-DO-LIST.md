@@ -1,10 +1,12 @@
 To do:
 
+0. FE::array and FE::concurrent_array
+
 1. concurrent_index_map, FE::atomic_exclusive_ptr, and FE::atomic_proxy_ptr.
 
 memory pool classes: FE::pool, FE::concurrent_pool, FE::pool_allocator, and FE::concurrent_pool_allocator.
 
-2. template container classes: FE::array, FE::concurrent_array, FE::list, FE::concurrent_list, FE::deque, FE::concurrent_deque, FE::hash_map, FE::concurrent_hash_map,
+2. template container classes: FE::list, FE::concurrent_list, FE::deque, FE::concurrent_deque, FE::hash_map, FE::concurrent_hash_map,
 FE::multi_map, FE::concurrent_multi_map, and concurrent_iterators
 
 3. Runtime function reflection system. Needs (concurrent)linked_array and (concurrent)hash_map.
