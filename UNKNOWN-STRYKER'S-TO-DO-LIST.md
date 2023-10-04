@@ -1,6 +1,6 @@
 To do:
 
-1. concurrent_index_map, FE::concurrent_exclusive_ptr(std::atomic<FE::exclusive_ptr<T>>), and FE::concurrent_proxy_ptr(std::atomic<FE::proxy_ptr<T>>).
+1. concurrent_index_map, FE::atomic_exclusive_ptr, and FE::atomic_proxy_ptr.
 
 memory pool classes: FE::pool, FE::concurrent_pool, FE::pool_allocator, and FE::concurrent_pool_allocator.
 
