@@ -1,8 +1,6 @@
 To do:
 
-* refactor iterators
-
-0. FE::array, FE::array_view, FE::concurrent_array, and FE::concurrent_array_view
+0. FE::array_view, FE::concurrent_array, and FE::concurrent_array_view
 
 1. concurrent_index_map, FE::atomic_exclusive_ptr, and FE::atomic_proxy_ptr.
 
