@@ -35,4 +35,4 @@ FPS/TPS game dev features
 
 Due date: 2027
 
-Frogman Engine Editor with a visual scripting language? Some day in the future. Translate [Visual Script -> C++].
+Frogman Engine Editor with a visual scripting language? Some day in the future. Translation [Visual Script -> C++].
