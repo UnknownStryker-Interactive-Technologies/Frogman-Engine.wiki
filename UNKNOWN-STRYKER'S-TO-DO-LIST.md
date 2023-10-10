@@ -11,7 +11,7 @@ FE::map, and FE::concurrent_map, FE::multi_map, and FE::concurrent_multi_map
 
 3. Runtime function reflection system.
 
-4. +Doxygen, Remove redundant code
+4. +Doxygen and redundant code removal
 
 ---- Due Date: December 2023 ----
 
