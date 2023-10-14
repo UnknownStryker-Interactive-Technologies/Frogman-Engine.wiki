@@ -2,7 +2,7 @@ To do:
 
 1. FE::concurrent_array
 
-2.  FE::hash_map
+2.  FE::hash_map, concurrent_hash_map
 
 memory pool classes: FE::pool, FE::concurrent_pool, FE::pool_allocator, and FE::concurrent_pool_allocator.
 
