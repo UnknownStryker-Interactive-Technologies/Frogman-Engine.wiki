@@ -1,8 +1,8 @@
 To do:
 
-1. FE::concurrent_array
+1. FE::concurrent_array, FE::list, and FE::concurrent_list
 
-2.  FE::hash_map, FE::concurrent_hash_map
+2.  FE::hash_map and FE::concurrent_hash_map
 
 memory pool classes: FE::pool, FE::concurrent_pool, FE::pool_allocator, and FE::concurrent_pool_allocator.
 
