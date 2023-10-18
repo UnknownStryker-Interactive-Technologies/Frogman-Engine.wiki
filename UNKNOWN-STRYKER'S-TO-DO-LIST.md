@@ -3,7 +3,7 @@ To do:
 1. FE::concurrent_array, FE::list, FE::concurrent_list, FE::pool, FE::concurrent_pool, FE::pool_allocator, and FE::concurrent_pool_allocator.
 
 
-2.  FE::hash_map, FE::map, FE::directed_acyclic_graph
+2.  FE::hash_map, FE::map, FE::set, and FE::directed_acyclic_graph
 
 
 3. Runtime function reflection system.
