@@ -4,8 +4,6 @@ To do:
 
 4. +Doxygen, Remove redundant code
 
----- Due Date: December 2023 ----
-
 5. DirectX11 renderer, Input stream & output stream, and serializer
 
 Culling and optimization systems
