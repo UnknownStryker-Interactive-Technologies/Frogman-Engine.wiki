@@ -6,7 +6,7 @@ To do:
 
 3. Runtime function reflection system.
 
-4. DirectX11 renderer, Input stream & output stream, and serializer
+4. DirectX11 renderer, Input & Output System, and Serializer
 
 Culling and optimization systems
 
