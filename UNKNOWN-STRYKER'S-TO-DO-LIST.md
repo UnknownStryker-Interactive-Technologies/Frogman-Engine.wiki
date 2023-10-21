@@ -6,9 +6,7 @@ To do:
 
 3. Runtime function reflection system.
 
-4. +Doxygen, Remove redundant code
-
-5. DirectX11 renderer, Input stream & output stream, and serializer
+4. DirectX11 renderer, Input stream & output stream, and serializer
 
 Culling and optimization systems
 
@@ -23,6 +21,8 @@ Ray Tracing
 game components
 
 FPS/TPS game dev features
+
++Doxygen, Remove redundant code
 
 ——————————————————————————-
 
