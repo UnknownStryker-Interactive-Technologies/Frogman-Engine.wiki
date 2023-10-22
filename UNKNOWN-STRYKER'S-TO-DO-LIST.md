@@ -3,6 +3,7 @@ To do:
 0. memmove() 
 
 template < ADDRESS IsDestAligned = ADDRESS::_NOT_ALIGNED >
+
 _FORCE_INLINE_ void FE::memmove(void* dest_pointer_p, void* source_pointer_p, size_t size_in_bytes_p) noexcept;
 
 
