@@ -1,12 +1,8 @@
 To do:
 
-1. FE::array and FE::hash_map
+1. FE::pool, FE::pool_allocator, FE::concurrent_pool, and FE::concurrent_pool_allocator
 
-2. FE::pool, FE::pool_allocator, FE::concurrent_pool, and FE::concurrent_pool_allocator
-
-3. Runtime function reflection system.
-
-4. DirectX11 renderer, Input & Output System, and Serializer
+2. DirectX11 renderer, Input & Output System, and Serializer
 
 Culling and optimization systems
 
@@ -23,6 +19,8 @@ game components
 FPS/TPS game dev features
 
 +Doxygen, Remove redundant code
+
+Runtime function reflection system.
 
 ——————————————————————————-
 
