@@ -1,6 +1,6 @@
 To do:
 
-1. FE::pool, FE::pool_allocator, FE::priority_queue and FE::hash_map
+1. FE::pool_allocator
 
 2. DirectX11 renderer, Input & Output System, and Serializer
 
