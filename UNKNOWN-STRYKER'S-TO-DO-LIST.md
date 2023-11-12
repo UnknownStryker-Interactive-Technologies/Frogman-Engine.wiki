@@ -1,8 +1,6 @@
 To do:
 
-1. FE::pool_allocator
-
-2. DirectX11 renderer, Input & Output System, and Serializer
+DirectX11 renderer, Input & Output System, and Serializer
 
 Culling and optimization systems
 
