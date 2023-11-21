@@ -1,5 +1,7 @@
 To do:
 
+Study and review all the prerequisite mathematical topics before jumping into the world of three-dimensional computer graphics
+
 DirectX11 renderer, Input & Output System, and Serializer
 
 Culling and optimization systems
