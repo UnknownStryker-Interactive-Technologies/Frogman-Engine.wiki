@@ -2,25 +2,11 @@ To do:
 
 Study and review all the prerequisite mathematical topics before jumping into the world of three-dimensional computer graphics
 
-DirectX11 renderer, Input & Output System, and Serializer
+DirectX11 renderer [Culling and optimization systems / PhysX / Fidelity FSR / Ray Tracing]
 
-Culling and optimization systems
+Runtime function reflection system, Game components, parallelized game framework, and FPS/TPS game dev features.
 
-PhysX
-
-Game loop parallelism system
-
-Fidelity FSR
-
-Ray Tracing
-
-game components
-
-FPS/TPS game dev features
-
-+Doxygen, Remove redundant code
-
-Runtime function reflection system.
++Doxygen
 
 *re-implement STL containers
 
