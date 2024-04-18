@@ -2,7 +2,7 @@ To do:
 
 Study and review all the prerequisite mathematical topics before jumping into the world of three-dimensional computer graphics
 
-DirectX renderer [Culling and optimization systems / PhysX / Fidelity FSR / Ray Tracing]
+3D renderer [Culling and optimization systems / PhysX / Fidelity FSR / Ray Tracing]
 
 Runtime function reflection system, Game components, parallelized game framework, and FPS/TPS game dev features.
 
