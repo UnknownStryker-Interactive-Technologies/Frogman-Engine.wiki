@@ -1,7 +1,5 @@
 To do:
 
-- Optimize FE smart pointers
-
 Study and review all the prerequisite mathematical topics before jumping into the world of three-dimensional computer graphics
 
 DirectX renderer [Culling and optimization systems / PhysX / Fidelity FSR / Ray Tracing]
